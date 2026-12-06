@@ -433,6 +433,10 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </template>
 <noscript><p style="padding:24px;font-family:sans-serif">Para ver esta web necesitás activar JavaScript.</p></noscript>
 <script>window.__ASSETS = {"05673400eab637da8a07b4ecf3465d1b": "assets/ig-hl4.jpg", "06e4747c23a7000a4a1166d7d56aca66": "assets/ig-hl2.jpg", "0902863c2ee9fbe0aa96c722268dd90b": "assets/cover2-senderos.jpg", "0ee400474833ed30d7bf0a31880f1977": "assets/logo-o.png", "10733fd0eab2c9ffa41a359fa115f20d": "assets/cover-06.jpg", "1237419ae04e10e519335c8744968740": "assets/kiva-logo.png", "1b02c2ea02bf252d36f3ffb56bf1dd28": "assets/jarra-sp3.png", "1c3d6f78adefa9995445bedfd23c2746": "assets/jarra-sp0.png", "28757c12eefbac30f570709cc8c5cee8": "assets/ig2-post4.jpg", "2efa464e3c9f0b6f2e0f97ce45607550": "assets/full-08.jpg", "32157ac38f206da6f6f1bc3f6062beb0": "assets/ArtGrootfontein.otf", "354048192ff88817a7e7827cbce01164": "assets/ig2-post3.jpg", "36c6c0b7b03b82fbf45fdd952c416dee": "assets/full-03.jpg", "3cf843ec70c9f394c08a1f265095a22c": "assets/el-copa.png", "47de79bed4540246edac3cb897bcd2a5": "assets/fondo-poster.jpg", "4c1dafb288f616efa9ec78b87b338e68": "assets/sillas-base.png", "52f3f94949ec8c08e4e137c13fc87565": "assets/ig2-post1.jpg", "5707a763926650d5d00f4ad9baa9e16b": "assets/tira-4.jpg", "5a2a54dd316d5bb0a059e3d011f19143": "assets/cover-01.jpg", "5b980c80b7c27ebdcafeb2b5a1ba8ed1": "assets/audio-yuyitos.png", "5f2e23ae5f35d726d319ada996e2670d": "assets/ig-hl1.jpg", "60c5e738edb7a29c1d71ca05b63f29ee": "assets/cover2-mamba.jpg", "66abbbcc9f29c2dacf505fe234d67768": "assets/full-10.jpg", "6848d42d52804e478ea26b1e494b7476": "assets/cover2-amina.jpg", "6b41fa92b628dba69e03793832d968ee": "assets/video-fondo-banner.mp4", "6d195893edb074b58bff3928aa3bfd14": "assets/jarra-sp1.png", "6df71c476f3cecdf644373cd50170ba8": "assets/el-mono.png", "7277de537c4ff7f7fe90b780543c53d1": "assets/cover-03.jpg", "7718a9e906f0eae34e0237b0c295612c": "assets/Montserrat-ExtraBoldItalic.ttf", "772fccb57ed7a9167dcd0b5e3f3d20bb": "assets/tira-2.jpg", "7824f24fec9fa0b3ea41eb1c45d71f31": "assets/ig-hl3.jpg", "7ba133a1bc2b3499fcdded7079f26a67": "assets/AstonScript.ttf", "7cbedb00e8327063ed208978bc4559d5": "assets/tira-3.jpg", "7de2e8b0d258eb9e6cbfde8cd75ce859": "assets/el-hielo.png", "840b6ec4d274abcdb5b51cdc5bc42e6c": "assets/cover2-kiva.jpg", "874e0acb7fd2ed33891239a615f5dece": "assets/curso-poster3.jpg", "8a733ff438629da8f6b3b263adad46b9": "assets/el-aceitunas.png", "8fa51fde0299733a7004cb0ae9271089": "assets/jarra-sp2.png", "98e4f478eed62e6985cdbb832282e7e1": "assets/full-04.jpg", "a4df1061345aacc1ac885ae102273f71": "assets/full-06.jpg", "a689c34a1b5f933f053b3804fa3956d9": "assets/cover-07.jpg", "b57f9f858707919bb163f93529391355": "assets/full-01.jpg", "c1bdcbadb278ee8bc5046c8a40db0cf4": "assets/ig2-post2.jpg", "c4ed26e793cccfff41200119a5cf5138": "assets/ig-hl5.jpg", "c6ac2a14d050728d8a7da9a23a8fdbd9": "assets/tira-5.jpg", "c6e5a3d8213341fc1655f161e866faf9": "assets/cover-10.jpg", "cd1aa95c36a34a97f70d840e563f8130": "assets/tira-1.jpg", "ce7c0edb43f99f9a379de838df6b4d4c": "assets/curso-fondo3.mp4", "d084647f00c01c76cbc557025549c913": "assets/tira-6.jpg", "dec1388f423641e6ca5562a65788d02f": "assets/full-07.jpg", "f5f3ae6ff3a37e6cefa888ed664509f9": "assets/full-05.jpg", "fa080ac79f3a5d2883ae2c853c594cdc": "assets/ig-avatar.jpg", "fcb93736db18d469c0d4567fb006dd02": "assets/full-02.jpg", "fcd579c57007816a1e2ff7beaab1f758": "assets/audio-senderos.mp4"};</script>
+<script>
+// CLAVE DEL FORMULARIO (Web3Forms): pegá tu Access Key entre las comillas
+window.WEB3FORMS_KEY = '8a199400-5d05-4f96-9d48-000b746cf0e8';
+</script>
 <script src="runtime.js"></script>
 <script>
 class Component extends DCLogic {
@@ -537,14 +541,15 @@ class Component extends DCLogic {
         const idea = (q('textarea') || {}).value || '';
         const subject = 'Comanda N.º 0' + s.orderNum + ' - ' + nombre;
         this.setState({ sending: true, err: '', sent: false });
-        fetch('https://formsubmit.co/ajax/clericocrea@gmail.com', {
+        if (!window.WEB3FORMS_KEY || window.WEB3FORMS_KEY.indexOf('PEGA') === 0) { this.setState({ sending: false, err: 'falta configurar la clave del formulario' }); return; }
+        fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ _subject: subject, _template: 'table', _captcha: 'false', _replyto: email, Nombre: nombre, Email: email, Pedido: pedido.join(', ') || '-', Idea: idea || '-' })
+          body: JSON.stringify({ access_key: window.WEB3FORMS_KEY, subject: subject, from_name: 'Web estudio clericó', replyto: email, Nombre: nombre, Email: email, Pedido: pedido.join(', ') || '-', Idea: idea || '-', botcheck: '' })
         }).then((r) => r.json().catch(() => ({ success: false, message: 'HTTP ' + r.status }))).then((d) => {
-          if (d && (d.success === true || d.success === 'true')) { f.reset(); this.setState({ sending: false, sent: true }); }
-          else { console.warn('FormSubmit:', d); this.setState({ sending: false, err: (d && d.message) || 'error del servicio' }); }
-        }).catch((er) => { console.warn('FormSubmit:', er); this.setState({ sending: false, err: 'sin conexión con el servicio' }); });
+          if (d && d.success) { f.reset(); this.setState({ sending: false, sent: true }); }
+          else { console.warn('Web3Forms:', d); this.setState({ sending: false, err: (d && d.message) || 'error del servicio' }); }
+        }).catch((er) => { console.warn('Web3Forms:', er); this.setState({ sending: false, err: 'sin conexión con el servicio' }); });
       }
     };
   }

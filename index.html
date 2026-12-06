@@ -224,7 +224,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <span style="font-size: 12.5px; font-weight: 700; line-height: 1.4">{{tip}}</span>
 <div style="display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center">
 <button onClick="{{nextTip}}" style="background: #ECEBFF; color: #5D5BE8; border: none; border-radius: 999px; padding: 4px 10px; min-height: 28px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 10.5px; letter-spacing: 0.2px; cursor: pointer">OTRO CONSEJO</button>
-<a href="https://estudioclerico.com/curso/comanda-tu-creatividad" style="font-weight: 800; font-size: 10.5px; letter-spacing: 0.2px">VER EL CURSO →</a>
+<a href="https://estudio-clerico.tiendup.com/curso/comanda-tu-creatividad" target="_blank" rel="noopener" style="font-weight: 800; font-size: 10.5px; letter-spacing: 0.2px">VER EL CURSO →</a>
 </div>
 <span aria-hidden="true" style="position: absolute; right: -8px; bottom: 18px; width: 13px; height: 13px; background: #FFFDF5; border-right: 2px solid #5D5BE8; border-top: 2px solid #5D5BE8; transform: rotate(45deg)"></span>
 </div>
@@ -246,7 +246,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div style="display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: baseline">
 <span class="cl-price" style="font-family: 'Groot', sans-serif; font-size: 64px; line-height: 1.04; color: #6DFFA3">$60.000</span>
 </div>
-<a class="cl-curso-btn" href="https://estudioclerico.com/curso/comanda-tu-creatividad" style="background: #5D5BE8; color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 13px; letter-spacing: 0.2px; padding: 11px 22px; border-radius: 999px; text-shadow: none">QUIERO EL CURSO</a>
+<a class="cl-curso-btn" href="https://estudio-clerico.tiendup.com/curso/comanda-tu-creatividad" target="_blank" rel="noopener" style="background: #5D5BE8; color: #FFFFFF; text-decoration: none; font-weight: 800; font-size: 13px; letter-spacing: 0.2px; padding: 11px 22px; border-radius: 999px; text-shadow: none">QUIERO EL CURSO</a>
 </div>
 </div>
 </div>
@@ -327,7 +327,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </div>
 
 <div style="flex: 0 1 440px; min-width: 300px; filter: drop-shadow(0 18px 30px rgba(20,16,90,0.35))">
-<div aria-hidden="true" style="height: 14px; background-color: #FFFDF5; background-image: radial-gradient(circle at 10px 0, #5D5BE8 8px, transparent 8.5px); background-size: 20px 14px"></div>
+<div aria-hidden="true" style="height: 14px; background-color: #FFFDF5; -webkit-mask-image: radial-gradient(circle at 50% 0, transparent 8px, #000 8.5px); mask-image: radial-gradient(circle at 50% 0, transparent 8px, #000 8.5px); -webkit-mask-size: 20px 14px; mask-size: 20px 14px; -webkit-mask-repeat: round; mask-repeat: round"></div>
 <form onSubmit="{{send}}" style="background: #FFFDF5; color: #4D4640; padding: 16px 28px 24px; display: flex; flex-direction: column; gap: 12px; font-family: 'Space Mono', monospace; font-size: 14px; position: relative">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
 <span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 18px; color: #5D5BE8">estudio clericó</span>
@@ -346,12 +346,15 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 </fieldset>
 <label style="display: flex; flex-direction: column; gap: 4px">Contanos tu idea
 <textarea rows="3" style="border: 2px dashed #9A97C9; border-radius: 6px; background: transparent; padding: 8px; font-family: 'Space Mono', monospace; font-size: 15px; color: #4D4640; resize: vertical"></textarea></label>
-<button type="submit" style="margin-top: 4px; background: #6DFFA3; color: #5D5BE8; border: none; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 17px; text-transform: uppercase; padding: 16px 24px; border-radius: 999px; cursor: pointer">Mandar comanda</button>
+<button type="submit" style="margin-top: 4px; background: #6DFFA3; color: #5D5BE8; border: none; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 17px; text-transform: uppercase; padding: 16px 24px; border-radius: 999px; cursor: pointer" disabled="{{sending}}">{{sendLabel}}</button>
 <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
 <p role="status" style="margin: 0; text-align: center; font-weight: 700; color: #5D5BE8">¡Pedido en marcha! Te escribimos pronto.</p>
 </sc-if>
+<sc-if value="{{hasErr}}" hint-placeholder-val="{{ false }}">
+<p role="alert" style="margin: 0; text-align: center; font-size: 13px; line-height: 1.5; color: #B23A48">No se pudo enviar ({{errMsg}}). Escribinos a <a href="mailto:clericocrea@gmail.com" style="color: #5D5BE8; font-weight: 700">clericocrea@gmail.com</a></p>
+</sc-if>
 </form>
-<div aria-hidden="true" style="height: 14px; background-color: #FFFDF5; background-image: radial-gradient(circle at 10px 14px, #5D5BE8 8px, transparent 8.5px); background-size: 20px 14px"></div>
+<div aria-hidden="true" style="height: 14px; background-color: #FFFDF5; -webkit-mask-image: radial-gradient(circle at 50% 100%, transparent 8px, #000 8.5px); mask-image: radial-gradient(circle at 50% 100%, transparent 8px, #000 8.5px); -webkit-mask-size: 20px 14px; mask-size: 20px 14px; -webkit-mask-repeat: round; mask-repeat: round"></div>
 </div>
 </div>
 </section>
@@ -524,27 +527,24 @@ class Component extends DCLogic {
  tip: tips[s.tip % tips.length], nextTip: () => this.setState((st) => ({ tip: st.tip + 1 })), tabs, shown, tiles, services, folders, testis, tPages, tTrack, tPrev, tNext, tLabel, orderNum: s.orderNum,
       orderItems: services.map((x) => x.title).concat(['Consultoría', 'Curso']),
       hasOpen: !!op, openName: op ? op.name : '', openTags: op ? (op.tags || []) : [], openFull: op ? op.full : '', close: () => this.setState({ open: -1 }),
-      sent: s.sent, send: (e) => {
+      sent: s.sent, sending: !!s.sending, sendLabel: s.sending ? 'Enviando…' : 'Mandar comanda', hasErr: !!s.err, errMsg: s.err || '',
+      send: (e) => {
         e.preventDefault();
+        if (this.state.sending) return;
         const f = e.currentTarget, q = (sel) => f.querySelector(sel);
         const nombre = (q('input[type=text]') || {}).value || '', email = (q('input[type=email]') || {}).value || '';
-        const pedido = Array.from(f.querySelectorAll('input[type=checkbox]')).filter((c) => c.checked).map((c) => '- ' + c.parentNode.textContent.trim()).join('\n');
+        const pedido = Array.from(f.querySelectorAll('input[type=checkbox]')).filter((c) => c.checked).map((c) => c.parentNode.textContent.trim());
         const idea = (q('textarea') || {}).value || '';
-        const body = 'Nombre: ' + nombre + '\nEmail: ' + email + '\n\nPedido:\n' + (pedido || '-') + '\n\nIdea:\n' + idea;
         const subject = 'Comanda N.º 0' + s.orderNum + ' - ' + nombre;
-        const btn = q('button[type=submit]') || q('button');
-        if (btn) { btn.disabled = true; btn.dataset.t = btn.textContent; btn.textContent = 'ENVIANDO…'; }
+        this.setState({ sending: true, err: '', sent: false });
         fetch('https://formsubmit.co/ajax/clericocrea@gmail.com', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ _subject: subject, _template: 'table', _captcha: 'false', _replyto: email, Nombre: nombre, Email: email, Pedido: pedido.replace(/^- /gm, '').split('\n').join(', ') || '-', Idea: idea || '-' })
-        }).then((r) => r.json()).then((d) => {
-          if (d && (d.success === true || d.success === 'true')) { f.reset(); this.setState({ sent: true }); }
-          else throw new Error('fail');
-        }).catch(() => {
-          window.location.href = 'mailto:clericocrea@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-          this.setState({ sent: true });
-        }).finally(() => { if (btn) { btn.disabled = false; btn.textContent = btn.dataset.t; } });
+          body: JSON.stringify({ _subject: subject, _template: 'table', _captcha: 'false', _replyto: email, Nombre: nombre, Email: email, Pedido: pedido.join(', ') || '-', Idea: idea || '-' })
+        }).then((r) => r.json().catch(() => ({ success: false, message: 'HTTP ' + r.status }))).then((d) => {
+          if (d && (d.success === true || d.success === 'true')) { f.reset(); this.setState({ sending: false, sent: true }); }
+          else { console.warn('FormSubmit:', d); this.setState({ sending: false, err: (d && d.message) || 'error del servicio' }); }
+        }).catch((er) => { console.warn('FormSubmit:', er); this.setState({ sending: false, err: 'sin conexión con el servicio' }); });
       }
     };
   }

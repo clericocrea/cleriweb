@@ -102,6 +102,8 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 .cl-ig-hl{flex-wrap:nowrap!important;overflow-x:auto;gap:14px!important;padding-bottom:4px}
 .cl-ig-hl>div{flex:none}
 .cl-foot-in{padding:14px 16px 12px!important;gap:2px 16px!important;justify-content:center!important;text-align:center}
+.cl-social{justify-content:center}
+.cl-foot-in .cl-social a{padding:0!important;flex:none}
 .cl-foot-in>div,.cl-foot-in>nav{gap:0 14px!important;font-size:12px!important;justify-content:center;flex-basis:100%}
 .cl-foot-in a{padding:4px 0!important}
 .cl-foot-in>span{font-size:11px!important;flex-basis:100%;margin-top:4px}
@@ -314,7 +316,6 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <section id="contacto" style="background: #5D5BE8; color: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<span style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; color: #6DFFA3">Consultorías</span>
 <h2 style="margin: 0; font-family: 'Groot', sans-serif; font-weight: 400; font-size: clamp(120px, 23.5vw, 340px); line-height: 1; white-space: nowrap; text-transform: uppercase">Chinchin</h2>
 <p style="margin: 0; max-width: 460px; font-size: 18px; color: #ECEBFF">Revisamos tu marca, ordenamos ideas y armamos juntos el próximo paso. Mandanos tu comanda y te respondemos.</p>
 <div role="img" aria-label="Dos sillas y una mesa menta con una jarra de clericó" class="cl-chairs" style="position: relative; width: 100%; max-width: 480px">
@@ -397,9 +398,10 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 
 <footer class="cl-foot" style="background: #5D5BE8; color: #FFFFFF">
 <div class="cl-foot-in" style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; font-weight: 700; font-size: 14px">
-<a href="mailto:clericocrea@gmail.com" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">clericocrea@gmail.com</a>
-<a href="https://www.instagram.com/estudio.clerico/" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFF; text-decoration: none; padding: 10px 0"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>@estudio.clerico</a>
+<div class="cl-social" style="display: flex; align-items: center; gap: 12px">
+<a href="mailto:clericocrea@gmail.com" aria-label="Mandanos un mail" title="clericocrea@gmail.com" style="display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 999px; background: rgba(255,255,255,0.14); color: #FFFFFF; text-decoration: none"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M4 7l8 6 8-6"></path></svg></a>
+<a href="https://www.instagram.com/estudio.clerico/" target="_blank" rel="noopener" aria-label="Instagram de estudio clericó" title="@estudio.clerico" style="display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 999px; background: rgba(255,255,255,0.14); color: #FFFFFF; text-decoration: none"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg></a>
+<a href="https://www.youtube.com/@EstudioCleric%C3%B3" target="_blank" rel="noopener" aria-label="Canal de YouTube de estudio clericó" title="YouTube" style="display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 999px; background: rgba(255,255,255,0.14); color: #FFFFFF; text-decoration: none"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor" stroke="none"></path></svg></a>
 </div>
 <nav aria-label="Pie de página" style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 700; font-size: 14px">
 <a href="#proyectos" style="color: #6DFFA3; text-decoration: none; padding: 10px 0">Proyectos</a>

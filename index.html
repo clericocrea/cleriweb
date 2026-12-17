@@ -192,7 +192,7 @@ input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px soli
 <div class="cl-srv-wrap" style="position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 1200px">
 <img class="cl-drift cl-srv-photo" src="/_blob/cd1aa95c36a34a97f70d840e563f8130" alt="" style="animation: clDrift 7s ease-in-out infinite; --dx: 10px; --dy: -12px; --r: -2deg; position: absolute; left: 6%; top: 20%; width: 7%; aspect-ratio: 1; object-fit: cover">
 <img class="cl-drift cl-srv-photo" src="/_blob/772fccb57ed7a9167dcd0b5e3f3d20bb" alt="" style="animation: clDrift 8s ease-in-out -2s infinite; --dx: -12px; --dy: 10px; --r: 2deg; position: absolute; right: 5%; top: 17%; width: 8%; aspect-ratio: 1; object-fit: cover">
-<img class="cl-drift cl-srv-photo" src="/_blob/c6ac2a14d050728d8a7da9a23a8fdbd9" alt="" style="animation: clDrift 6.5s ease-in-out -4s infinite; --dx: 8px; --dy: 12px; --r: 1.5deg; position: absolute; left: 36%; top: 60%; width: 7%; aspect-ratio: 1; object-fit: cover">
+<img class="cl-drift cl-srv-photo" src="/_blob/c6ac2a14d050728d8a7da9a23a8fdbd9" alt="" style="animation: clDrift 6.5s ease-in-out -4s infinite; --dx: 8px; --dy: 12px; --r: 1.5deg; position: absolute; left: 36%; top: 52%; width: 7%; aspect-ratio: 1; object-fit: cover">
 <img class="cl-drift cl-srv-photo" src="/_blob/d084647f00c01c76cbc557025549c913" alt="" style="animation: clDrift 7.5s ease-in-out -1s infinite; --dx: -10px; --dy: -10px; --r: -1.5deg; position: absolute; right: 18%; top: 62%; width: 7.5%; aspect-ratio: 1; object-fit: cover">
 
 <sc-for list="{{folders}}" as="f" hint-placeholder-count="6">
@@ -489,12 +489,12 @@ class Component extends DCLogic {
     const tiles = tira.concat(tira, tira, tira);
 
     const services = [
-      { title: 'Branding', desc: 'La identidad completa de tu marca: estrategia, nombre, logo, paleta, tipografías y aplicaciones.', pos: 'left: 25%; top: 21%', side: 'r', vert: 't' },
-      { title: 'Rebranding', desc: 'Repensamos tu marca desde la raíz cuando ya no te representa.', pos: 'left: 60%; top: 30%', side: 'l', vert: 't' },
-      { title: 'Restyling', desc: 'Actualizamos tu identidad sin perder lo que la gente ya reconoce.', pos: 'left: 6%; top: 50%', side: 'r', vert: 't' },
-      { title: 'Toolkits', desc: 'Kits de elementos gráficos para tu marca: ilustraciones, íconos, patrones y stickers propios.', pos: 'left: 48%; top: 66%', side: 'r', vert: 'b' },
-      { title: 'Contenido', desc: 'Ideas, guiones, piezas y calendario para tus redes.', pos: 'right: 3%; top: 40%', side: 'l', vert: 't' },
-      { title: 'Filmación', desc: 'Grabamos y editamos videos para tu marca, del guion al corte final.', pos: 'left: 22%; top: 70%', side: 'r', vert: 'b' }
+      { title: 'Branding', desc: 'La identidad completa de tu marca: nombre, logo, paleta, tipografías y aplicaciones. También rebranding y restyling.', pos: 'left: 21%; top: 19%', side: 'r', vert: 't' },
+      { title: 'Ideación', desc: 'Ideas, conceptos y guiones para tus campañas, lanzamientos y redes.', pos: 'left: 60%; top: 32%', side: 'l', vert: 't' },
+      { title: 'IA Content', desc: 'Imágenes, videos y piezas creadas con inteligencia artificial, con la estética de tu marca.', pos: 'left: 4%; top: 52%', side: 'r', vert: 't' },
+      { title: 'Toolkits', desc: 'Kits de elementos gráficos para tu marca: ilustraciones, íconos, patrones y stickers propios.', pos: 'left: 50%; top: 70%', side: 'r', vert: 'b' },
+      { title: 'Edición', desc: 'Edición de videos para redes: cortes, ritmo, subtítulos, música y color.', pos: 'right: 2%; top: 42%', side: 'l', vert: 't' },
+      { title: 'Filmación', desc: 'Grabamos videos para tu marca, del guion al último plano.', pos: 'left: 18%; top: 64%', side: 'r', vert: 'b' }
     ];
     const folders = services.map((f, i) => {
       const open = s.folder === i, r = f.side === 'r', t = f.vert === 't';
